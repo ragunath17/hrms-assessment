@@ -1,0 +1,111 @@
+/* Container */
+.auth-bg-container {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 24px 0;
+}
+
+.auth-container {
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 32px;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  font-family: "Inter", sans-serif;
+}
+
+/* Heading */
+.auth-container h2 {
+  margin-bottom: 20px;
+  font-size: 26px;
+  font-weight: 600;
+  color: #222;
+}
+
+/* Form */
+.auth-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Inputs */
+.auth-container input {
+  padding: 12px 14px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  transition: border 0.2s;
+  outline: none;
+}
+
+.auth-container input:focus {
+  border-color: #4b7bfd;
+  box-shadow: 0 0 4px rgba(75, 123, 253, 0.4);
+}
+
+/* Button */
+.auth-container button {
+  padding: 12px;
+  font-size: 16px;
+  font-weight: 500;
+  background-color: #4b7bfd;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.auth-container button:hover {
+  background-color: #3b6ae0;
+}
+
+/* Error Message */
+.error {
+  background: #ffe6e6;
+  padding: 10px;
+  color: #d60000;
+  border-radius: 4px;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+/* Login link */
+.auth-container p {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.auth-container a {
+  color: #4b7bfd;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.auth-container a:hover {
+  text-decoration: underline;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  .auth-container {
+    margin: 30px 16px;
+    padding: 24px;
+  }
+
+  .auth-container h2 {
+    font-size: 22px;
+  }
+
+  .auth-container button {
+    font-size: 15px;
+  }
+}

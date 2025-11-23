@@ -1,0 +1,28 @@
+.App {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f0f2f5;
+  min-height: 100vh;
+  width: 100vw;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Ensure the app and root take full height so centering works reliably */
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+}
+
+/* Make the immediate child of .App centered and constrained for typical forms */
+.App>* {
+  width: 100%;
+  max-width: 480px;
+  box-sizing: border-box;
+  padding: 16px;
+}
