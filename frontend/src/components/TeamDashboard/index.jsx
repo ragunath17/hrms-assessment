@@ -21,7 +21,7 @@ class TeamDashboard extends Component {
         if (!token) return;
 
         try {
-            const res = await fetch("http://localhost:5000/api/teams", {
+            const res = await fetch("https://hrms-backend-2sro.onrender.com/api/teams", {
                 headers: { Authorization: `Bearer ${token}` }
             });
             if (!res.ok) throw new Error("Failed to fetch teams");
@@ -45,7 +45,7 @@ class TeamDashboard extends Component {
         this.setState({ loading: true, error: null });
 
         try {
-            const res = await fetch("http://localhost:5000/api/employees", {
+            const res = await fetch("https://hrms-backend-2sro.onrender.com/api/employees", {
                 headers: { Authorization: `Bearer ${token}` }
             });
 
@@ -104,7 +104,7 @@ class TeamDashboard extends Component {
 
                 if (shouldBeAssigned) {
                     // assign -> POST /api/teams/:teamId/assign
-                    const res = await fetch(`http://localhost:5000/api/teams/${t.id}/assign`, {
+                    const res = await fetch(`https://hrms-backend-2sro.onrender.com/api/teams/${t.id}/assign`, {
                         method: "POST",
                         headers: {
                             "Content-Type": "application/json",
@@ -119,7 +119,7 @@ class TeamDashboard extends Component {
                     }
                 } else {
                     // unassign -> DELETE /api/teams/:teamId/unassign
-                    const res = await fetch(`http://localhost:5000/api/teams/${t.id}/unassign`, {
+                    const res = await fetch(`https://hrms-backend-2sro.onrender.com/api/teams/${t.id}/unassign`, {
                         method: "DELETE",
                         headers: {
                             "Content-Type": "application/json",

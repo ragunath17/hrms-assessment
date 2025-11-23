@@ -33,7 +33,7 @@ class EmployeeDashboard extends Component {
     }
 
     try {
-      const response = await fetch('http://localhost:5000/api/employees', {
+      const response = await fetch('https://hrms-backend-2sro.onrender.com/api/employees', {
         headers: {
           'Authorization': `Bearer ${token}`,
           'Content-Type': 'application/json'
@@ -87,7 +87,7 @@ class EmployeeDashboard extends Component {
     const token = localStorage.getItem('token');
     if (!window.confirm("Are you sure?")) return;
 
-    await fetch(`http://localhost:5000/api/employees/${id}`, {
+    await fetch(`https://hrms-backend-2sro.onrender.com/api/employees/${id}`, {
       method: 'DELETE',
       headers: { 'Authorization': `Bearer ${token}` }
     });
@@ -101,8 +101,8 @@ class EmployeeDashboard extends Component {
     const token = localStorage.getItem('token');
 
     const apiUrl = editing
-      ? `http://localhost:5000/api/employees/${formData.id}`
-      : `http://localhost:5000/api/employees`;
+      ? `https://hrms-backend-2sro.onrender.com/api/employees/${formData.id}`
+      : `https://hrms-backend-2sro.onrender.com/api/employees`;
     const method = editing ? "PUT" : "POST";
 
     await fetch(apiUrl, {

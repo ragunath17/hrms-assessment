@@ -31,7 +31,7 @@ class LogDashboard extends Component {
         this.setState({ loading: true, error: null });
 
         try {
-            const res = await fetch("http://localhost:5000/api/logs", {
+            const res = await fetch("https://hrms-backend-2sro.onrender.com/api/logs", {
                 headers: { Authorization: `Bearer ${token}` }
             });
 
